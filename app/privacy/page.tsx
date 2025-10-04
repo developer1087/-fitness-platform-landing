@@ -23,9 +23,10 @@ export default function PrivacyPolicy() {
             We collect information you provide directly to us, including:
           </p>
           <ul className="list-disc pl-6 text-gray-700 space-y-2">
-            <li>Account information (name, email, password)</li>
+            <li>Account information (name, phone number, email address)</li>
             <li>Profile information (fitness goals, preferences)</li>
             <li>Workout data and progress tracking</li>
+            <li>Messages between trainers and trainees</li>
             <li>Payment information (processed securely through third-party providers)</li>
           </ul>
 
@@ -41,9 +42,38 @@ export default function PrivacyPolicy() {
             <li>Ensure platform security and prevent fraud</li>
           </ul>
 
+          <h2 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">Data Security</h2>
+          <p className="text-gray-700">
+            All user data is encrypted in transit using industry-standard TLS/HTTPS protocols. We use Firebase (Google Cloud Platform) as our secure data storage provider, which implements enterprise-grade security measures to protect your information.
+          </p>
+
+          <h2 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">Your Data Rights</h2>
+          <p className="text-gray-700">
+            You have the right to:
+          </p>
+          <ul className="list-disc pl-6 text-gray-700 space-y-2">
+            <li>Access your personal data</li>
+            <li>Correct inaccurate data</li>
+            <li>Request deletion of your data</li>
+            <li>Export your data</li>
+          </ul>
+
+          <h2 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">Account and Data Deletion</h2>
+          <p className="text-gray-700">
+            You can request deletion of your account and all associated data at any time. To request account deletion:
+          </p>
+          <ol className="list-decimal pl-6 text-gray-700 space-y-2">
+            <li>Send an email to <a href="mailto:privacy@ryzup.me" className="text-blue-600 hover:underline">privacy@ryzup.me</a> with the subject line &quot;Account Deletion Request&quot;</li>
+            <li>Include your registered phone number or email address</li>
+            <li>We will process your request within 30 days and confirm deletion via email</li>
+          </ol>
+          <p className="text-gray-700 mt-4">
+            Upon deletion, all your personal data, workout history, messages, and account information will be permanently removed from our systems.
+          </p>
+
           <h2 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">Contact Us</h2>
           <p className="text-gray-700">
-            If you have questions about this Privacy Policy, please contact us at{" "}
+            If you have questions about this Privacy Policy or data practices, please contact us at{" "}
             <a href="mailto:privacy@ryzup.me" className="text-blue-600 hover:underline">
               privacy@ryzup.me
             </a>
